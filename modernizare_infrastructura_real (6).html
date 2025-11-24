@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Drumuri pentru Toți — Proiect Real</title>
+  <style>
+    :root{--bg:#f4f7fb;--card:#ffffff;--accent:#2463eb;--muted:#6b7280;--success:#16a34a}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:var(--bg); color:#0f172a}
+    header{background:linear-gradient(90deg,#ffffff,#eef4ff);padding:18px 28px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 1px 0 rgba(15,23,42,0.04);flex-wrap:wrap}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo-img{width:60px;height:60px;border-radius:12px;object-fit:cover}
+    .title{font-size:18px;font-weight:700}
+    .hero-img{width:100%;border-radius:14px;margin:20px 0;box-shadow:0 8px 22px rgba(0,0,0,0.08)}
+    main{padding:22px;max-width:1100px;margin:0 auto}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(2,6,23,0.05)}
+    input,textarea,select{width:100%;padding:10px 12px;border:1px solid #e6edf5;border-radius:8px;font-size:14px}
+    label{display:block;font-size:13px;margin-bottom:6px;color:var(--muted)}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:#fff;font-weight:600;cursor:pointer}
+    .btn-ghost{background:transparent;border:1px solid #e6edf5;color:#0f172a}
+    footer{max-width:1100px;margin:20px auto;padding:12px 20px;text-align:center;color:var(--muted)}
+    html{scroll-behavior:smooth}
+    .fade-up{opacity:0;transform:translateY(20px);transition:all .7s ease}
+    .fade-up.show{opacity:1;transform:translateY(0)}
+    .hover-card:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(0,0,0,0.12);transition:0.3s}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <img src="https://picsum.photos/seed/logoproject/200/200" class="logo-img" alt="Logo Drumuri pentru Toți" />
+    <div>
+      <div class="title">Drumuri pentru Toți</div>
+      <div class="muted small">Modernizarea infrastructurii în zonele periferice din Piatra Neamț</div>
+    </div>
+  </div>
+  <nav style="display:flex; gap:18px; font-weight:600;">
+    <a href="#acasa" class="smooth">Acasă</a>
+    <a href="#despre-noi" class="smooth">Despre noi</a>
+    <a href="#harta" class="smooth">Harta zone</a>
+    <a href="#timeline" class="smooth">Timeline</a>
+  </nav>
+</header>
+
+<img src="https://picsum.photos/seed/roadwork/1200/600" class="hero-img" alt="Modernizare drumuri" />
+
+<main id="acasa">
+  <div class="card fade-up hover-card">
+    <h2>Drumuri pentru toți – Modernizare reală pentru comunitate</h2>
+    <p>Proiectul <strong>„Drumuri pentru Toți”</strong> își propune transformarea zonelor periferice ale orașului Piatra Neamț prin modernizarea drumurilor, îmbunătățirea accesului și creșterea siguranței rutiere. Dorim să implicăm cât mai mulți oameni, deoarece schimbarea începe cu comunitatea.</p>
+
+    <h3>Obiectivele proiectului</h3>
+    <ul>
+      <li><strong>Cartografierea problemelor</strong> – identificarea zonelor cu acces dificil</li>
+      <li><strong>Plan de modernizare etapizat</strong> – prioritate zonelor critice</li>
+      <li><strong>Atragerea sprijinului autorităților</strong> – prezentare oficială a proiectului</li>
+      <li><strong>Informarea comunității</strong> – campanii de conștientizare</li>
+      <li><strong>Proiectare durabilă</strong> – soluții eficiente și eco-friendly</li>
+    </ul>
+
+    <h3 style="margin-top:25px;">Cum te poți implica?</h3>
+    <p>Dacă ești interesat să contribui la modernizarea infrastructurii orașului, ai la dispoziție mai multe modalități:</p>
+    <ul>
+      <li><strong>Raportează o zonă cu probleme</strong> completând formularul dedicat</li>
+      <li><strong>Alătură-te echipei de voluntari</strong> pentru campaniile de informare</li>
+      <li><strong>Distribuie proiectul</strong> pentru ca mai multe persoane să afle despre inițiativă</li>
+      <li><strong>Participă la întâlnirile publice</strong> cu administrația locală</li>
+    </ul>
+
+    <div style="margin-top:20px;padding:18px;border-radius:12px;background:#eef4ff;box-shadow:0 4px 14px rgba(0,0,0,0.05);">
+      <h3>Trimite-ne un mesaj</h3>
+      <p>Dacă vrei să semnalezi o problemă, să oferi sprijin sau pur și simplu vrei să afli mai multe, completează formularul de mai jos.</p>
+      <form class="fade-up smooth" style="margin-top:12px;display:grid;gap:12px;">
+        <input type="text" placeholder="Nume" required />
+        <input type="email" placeholder="Email" required />
+        <textarea rows="3" placeholder="Mesajul tău..." required></textarea>
+        <button class="btn" type="submit">Trimite mesajul</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="despre-noi" class="card fade-up hover-card" style="margin-top:25px;">
+    <h2>Despre noi – Elevi ai clasei a XII-a D</h2>
+    <p>Suntem echipa <strong>„Drumuri de Piatra”</strong>, formată din trei elevi dedicați, pasionați de dezvoltarea comunității locale. Proiectul a fost realizat în cadrul unui program educațional, însă dorim ca el să aibă impact real.</p>
+    <ul>
+      <li><strong>Cristian Tofan</strong> – coordonator; analiza și strategia proiectului</li>
+      <li><strong>Olteanu Andrei</strong> – cercetare și documentare; studii privind infrastructura orașului</li>
+      <li><strong>Delia Puiu</strong> – design, prezentare și identitate vizuală</li>
+    </ul>
+    <p>Modernizarea drumurilor înseamnă siguranță, accesibilitate și șansa unui viitor mai bun pentru întreaga comunitate.</p>
+  </div>
+
+  <div id="harta" class="card fade-up hover-card" style="margin-top:25px;">
+    <h2>Harta zonelor vizate</h2>
+    <p>Zone identificate ca având probleme majore de acces:</p>
+    <ul>
+      <li>Cartierul Ciritei</li>
+      <li>Zona Bâtca Doamnei</li>
+      <li>Strada Izvoare</li>
+      <li>Cartierul Văleni – sector neasfaltat</li>
+      <li>Zona Tineretului – capăt de linie</li>
+    </ul>
+    <img src="https://picsum.photos/seed/map/1200/600" class="hero-img" alt="Harta infrastructură" />
+  </div>
+
+  <div id="timeline" class="card fade-up hover-card" style="margin-top:25px;">
+    <h2>Timeline-ul proiectului</h2>
+    <ul>
+      <li><strong>Etapa 1 – Cercetare (ianuarie)</strong>: identificarea problemelor și colectarea datelor</li>
+      <li><strong>Etapa 2 – Analiză (februarie)</strong>: evaluarea zonelor și stabilirea priorităților</li>
+      <li><strong>Etapa 3 – Propunere oficială (martie)</strong>: prezentarea proiectului către autorități</li>
+      <li><strong>Etapa 4 – Promovare publică (aprilie)</strong>: campanii de informare și sensibilizare</li>
+      <li><strong>Etapa 5 – Implementare (mai–decembrie)</strong>: lucrări de modernizare și testare</li>
+    </ul>
+  </div>
+
+  <div class="card fade-up hover-card" style="margin-top:25px;text-align:center;">
+    <h3>Logo-ul proiectului</h3>
+    <img src="https://picsum.photos/seed/logoproject/200/200" alt="Logo Drumuri pentru Toți" class="logo-img" style="width:100px;height:100px;border-radius:18px;margin-top:10px;" />
+  </div>
+</main>
+
+<footer>© 2025 Drumuri pentru Toți — proiect realizat de clasa a XII-a D</footer>
+
+<script>
+  // Animare fade-up la scroll
+  const faders = document.querySelectorAll('.fade-up');
+  const appearOptions = { threshold: 0.2, rootMargin: '0px 0px -50px 0px' };
+  const appearOnScroll = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('show'); observer.unobserve(entry.target); } });
+  }, appearOptions);
+  faders.forEach(fader => appearOnScroll.observe(fader));
+</script>
+
+</body>
+</html>
